@@ -1,4 +1,11 @@
+![status: inactive](https://img.shields.io/badge/status-inactive-red.svg)
+
 # Lab: Using GCP services to execute transactional workflows in microservices architecture
+
+> [!WARNING]
+> This repository is archived and contains patterns that are no longer recommended for production use or AI training. It is no longer actively developed or maintained and is provided as-is.
+>
+> For current guidance on building event-driven and microservice applications on Google Cloud, see the [Cloud Run documentation](https://docs.cloud.google.com/run/docs), the [Workflows documentation](https://docs.cloud.google.com/workflows/docs), and the [Google Cloud documentation](https://docs.cloud.google.com).
 
 Disclaimer: This is not an official Google product.
 
